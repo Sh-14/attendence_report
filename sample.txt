@@ -1,0 +1,4 @@
+The quick brown fox jumps over the lazy dog.
+This is a test sentence.
+Software engineering is a fascinating field.
+I will check for plagiarism in this file.
