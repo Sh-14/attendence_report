@@ -1,0 +1,24 @@
+{
+    "physio": [
+        {
+            "keywords": ["neck pain", "stiff neck", "sore neck"],
+            "symptoms": "Pain and stiffness in the neck, often accompanied by limited range of motion.",
+            "diagnosis": "This could be related to muscle strain or poor posture. Recommendations: Gentle neck stretches, applying heat or cold packs, and maintaining good posture. If pain persists, consult a physiotherapist."
+        },
+        {
+            "keywords": ["lower back pain", "sore lower back"],
+            "symptoms": "Dull or sharp ache in the lower back, which may worsen with movement.",
+            "diagnosis": "Common causes include muscle strain, ligament sprain, or a disc issue. Recommendations: Rest, gentle stretching, and avoiding heavy lifting. A physiotherapist can provide a more specific diagnosis and treatment plan."
+        },
+        {
+            "keywords": ["knee pain", "sore knee"],
+            "symptoms": "Pain in or around the knee joint, which may be sharp or a dull ache. Swelling may be present.",
+            "diagnosis": "Could be due to a variety of issues like tendonitis, bursitis, or ligament injuries. Recommendations: RICE (Rest, Ice, Compression, Elevation) method. Strengthening exercises for the muscles around the knee can also help. Seek professional advice for persistent pain."
+        },
+        {
+            "keywords": ["shoulder pain", "sore shoulder"],
+            "symptoms": "Pain in the shoulder joint, which may be felt when lifting the arm or at rest.",
+            "diagnosis": "Possible causes include rotator cuff injuries, bursitis, or impingement. Recommendations: Avoid activities that cause pain, gentle stretching, and strengthening exercises. A physiotherapist can help identify the specific cause."
+        }
+    ]
+}

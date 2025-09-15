@@ -1,0 +1,34 @@
+{
+    "physio": [
+        {
+            "keywords": ["neck pain", "stiff neck", "sore neck"],
+            "symptoms": "Pain and stiffness in the neck, often accompanied by limited range of motion. May include radiating pain to the shoulders.",
+            "diagnosis": "This could be related to muscle strain, poor posture, or underlying cervical spine issues. Recommendations: Gentle neck stretches, applying heat or cold packs, and maintaining good posture. For persistent or radiating pain, a detailed assessment by a physiotherapist is crucial. They may recommend manual therapy or specific exercises."
+        },
+        {
+            "keywords": ["lower back pain", "sore lower back"],
+            "symptoms": "Dull or sharp ache in the lower back, which may worsen with movement. Sometimes associated with sciatica (pain radiating down the leg).",
+            "diagnosis": "Common causes include muscle strain, ligament sprain, or a disc issue like a herniated disc. Recommendations: Rest, gentle stretching, core strengthening exercises, and avoiding heavy lifting. If you experience radiating pain, numbness, or weakness, see a physiotherapist or doctor immediately."
+        },
+        {
+            "keywords": ["knee pain", "sore knee"],
+            "symptoms": "Pain in or around the knee joint, which may be sharp or a dull ache. Swelling, instability, or locking of the knee may be present.",
+            "diagnosis": "Could be due to a variety of issues like tendonitis, bursitis, ligament injuries (e.g., ACL tear), or osteoarthritis. Recommendations: RICE (Rest, Ice, Compression, Elevation) method. A physiotherapist can perform special tests to diagnose the specific injury and create a rehabilitation program. Strengthening exercises for the quadriceps and hamstrings are often beneficial."
+        },
+        {
+            "keywords": ["shoulder pain", "sore shoulder"],
+            "symptoms": "Pain in the shoulder joint, which may be felt when lifting the arm, at rest, or at night. Limited range of motion is common.",
+            "diagnosis": "Possible causes include rotator cuff injuries, bursitis, impingement syndrome, or a frozen shoulder. Recommendations: Avoid activities that cause pain, gentle range-of-motion exercises, and strengthening of the rotator cuff and scapular muscles. A professional diagnosis is important for effective treatment."
+        },
+        {
+            "keywords": ["tennis elbow", "lateral epicondylitis"],
+            "symptoms": "Pain on the outside of the elbow, which may radiate down the forearm. Often worse with gripping or lifting.",
+            "diagnosis": "This is a form of tendonitis caused by overuse of the forearm muscles. Recommendations: Rest, ice, and wearing a brace can help. A physiotherapist may use techniques like massage, ultrasound, and specific exercises to promote healing."
+        },
+        {
+            "keywords": ["sciatica"],
+            "symptoms": "Pain that radiates from the lower back down one or both legs. It can range from a mild ache to a sharp, burning sensation.",
+            "diagnosis": "Sciatica is a symptom of an underlying problem, such as a herniated disc or spinal stenosis, that puts pressure on the sciatic nerve. Recommendations: Gentle stretches for the lower back and hamstrings can provide relief. A physiotherapist can help identify the cause and provide targeted treatment."
+        }
+    ]
+}
